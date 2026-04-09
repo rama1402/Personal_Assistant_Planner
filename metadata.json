@@ -1,0 +1,5 @@
+{
+  "name": "Nexus Assistant",
+  "description": "A unified personal assistant integrating Gmail, Drive, Photos, and Calendar with Gemini AI for context-aware support and daily insights.",
+  "requestFramePermissions": []
+}
